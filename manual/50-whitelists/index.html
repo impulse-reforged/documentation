@@ -1,0 +1,2745 @@
+
+
+<html>
+    <head>
+        <title>Team Whitelist Management Commands - impulse documentation</title>
+
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Team Whitelist Management Commands - impulse documentation" />
+        <meta property="og:site_name" content="impulse documentation" />
+
+            <meta property="og:description" content="
+
+This system provides comprehensive commands for managing team whitelists in impulse-reforged.
+
+ Chat Commands (In-Game)
+
+All chat commands require admin permissions. Use these in chat by typing the command.
+
+ `&#47;addwhitelist &lt;player&gt; &lt;team&gt; &lt;level&gt;`
+**Al..." />
+
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Code+Pro" />
+        <link rel="stylesheet" href="../../ldoc.css" />
+        <link rel="stylesheet" href="../../highlight.css" />
+
+        <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+        <link rel="manifest" href="site.webmanifest">
+    </head>
+
+    <body>
+        <main>
+
+
+
+<nav>
+    <header>
+
+            <a href="../../"><img src="https://raw.githubusercontent.com/riggs9162/impulse-reforged/refs/heads/main/impulse-white.png" alt="impulse logo" style="display: block; margin-left: auto; margin-right: auto; width: 75%; margin-bottom: 10px;"></a>
+            <a href="../../"><img src="https://raw.githubusercontent.com/riggs9162/impulse-reforged/refs/heads/main/reforged-white.png" alt="impulse logo" style="display: block; margin-left: auto; margin-right: auto; width: 50%; margin-bottom: 10px;"></a>
+
+        <input id="search" type="search" autocomplete="off" placeholder="Search..." />
+    </header>
+
+    <section>
+
+
+                <details class="category" open>
+                    <summary>
+                        <h2>Hooks</h2>
+                    </summary>
+
+                    <ul>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../hooks/client/">Client</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../hooks/client/#CheckMenuInput">
+CheckMenuInput
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../hooks/client/#CreateMenuMessages">
+CreateMenuMessages
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../hooks/client/#DisplayMenuMessages">
+DisplayMenuMessages
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../hooks/client/#GetDeathSound">
+GetDeathSound
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../hooks/client/#PlayerGetJailData">
+PlayerGetJailData
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../hooks/client/#PostPopulateInventoryItemMenu">
+PostPopulateInventoryItemMenu
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../hooks/client/#PrePopulateInventoryItemMenu">
+PrePopulateInventoryItemMenu
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../hooks/client/#ShouldDrawHUDBox">
+ShouldDrawHUDBox
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../hooks/server/">Server</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#CanEditDoor">
+CanEditDoor
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#CanStoreItem">
+CanStoreItem
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#ChatClassMessageSend">
+ChatClassMessageSend
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#ChatStateChanged">
+ChatStateChanged
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#ContainerPasscodeSet">
+ContainerPasscodeSet
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#DoInventorySearch">
+DoInventorySearch
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerAddUserToDoor">
+PlayerAddUserToDoor
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerArrested">
+PlayerArrested
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerBuyablePurchase">
+PlayerBuyablePurchase
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerCanHearCheck">
+PlayerCanHearCheck
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerChangeRPName">
+PlayerChangeRPName
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerConfiscateItem">
+PlayerConfiscateItem
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerCraftItem">
+PlayerCraftItem
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerDropDeathItems">
+PlayerDropDeathItems
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerDropItem">
+PlayerDropItem
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerDropMoney">
+PlayerDropMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerGetXP">
+PlayerGetXP
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerInitialSpawnLoaded">
+PlayerInitialSpawnLoaded
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerOpenStorage">
+PlayerOpenStorage
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerOpenStorage">
+PlayerOpenStorage
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerPurchaseDoor">
+PlayerPurchaseDoor
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerSellDoor">
+PlayerSellDoor
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerShouldBreakLegs">
+PlayerShouldBreakLegs
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerShouldGetHungry">
+PlayerShouldGetHungry
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerUnArrested">
+PlayerUnArrested
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerUnJailed">
+PlayerUnJailed
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerVendorBuy">
+PlayerVendorBuy
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PlayerZoneChanged">
+PlayerZoneChanged
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PostChatClassMessageSend">
+PostChatClassMessageSend
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PostInitPostEntity">
+PostInitPostEntity
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PostInventorySetup">
+PostInventorySetup
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PostSetupPlayer">
+PostSetupPlayer
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PreEarlyInventorySetup">
+PreEarlyInventorySetup
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#PrePlayerDeathRagdoll">
+PrePlayerDeathRagdoll
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#ProcessICChatMessage">
+ProcessICChatMessage
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#ProcessOOCMessage">
+ProcessOOCMessage
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../hooks/server/#RadioMessageFallback">
+RadioMessageFallback
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../hooks/shared/">Shared</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../hooks/shared/#CanPlayerChangeTeam">
+CanPlayerChangeTeam
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../hooks/shared/#CanUseInventory">
+CanUseInventory
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../hooks/shared/#OnSchemaLoaded">
+OnSchemaLoaded
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../hooks/shared/#OnSyncUpdate">
+OnSyncUpdate
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../hooks/shared/#PlayerGetKnownName">
+PlayerGetKnownName
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../hooks/shared/#PostConfigLoad">
+PostConfigLoad
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+                    </ul>
+                </details>
+
+
+
+                <details class="category" open>
+                    <summary>
+                        <h2>Libraries</h2>
+                    </summary>
+
+                    <ul>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.anim/">impulse.Anim</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.anim/#ForceSequence">
+ForceSequence
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.anim/#GetModelClass">
+GetModelClass
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.anim/#SetModelClass">
+SetModelClass
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.business/">impulse.Business</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.business/#CanBuy">
+CanBuy
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.business/#Define">
+Define
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.business/#SpawnBuyable">
+SpawnBuyable
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.colors/">impulse.Colors</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.colors/#Add">
+Add
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.colors/#Get">
+Get
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.currency/">impulse.Currency</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#AddBankMoney">
+AddBankMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#AddMoney">
+AddMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.currency/#CanAfford">
+CanAfford
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.currency/#CanAffordBank">
+CanAffordBank
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.currency/#GetBankMoney">
+GetBankMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.currency/#GetMoney">
+GetMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#SetBankMoney">
+SetBankMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#SetMoney">
+SetMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#SpawnMoney">
+SpawnMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#TakeBankMoney">
+TakeBankMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#TakeMoney">
+TakeMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#WipeAll">
+WipeAll
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#WipeBankMoney">
+WipeBankMoney
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.currency/#WipeMoney">
+WipeMoney
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.database/">impulse.Database</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.database/#AddToSchema">
+AddToSchema
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.database/#Connect">
+Connect
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.database/#InsertSchema">
+InsertSchema
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.database/#LoadTables">
+LoadTables
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.database/#PrintAllPlayers">
+PrintAllPlayers
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.database/#WipeTables">
+WipeTables
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.group/">impulse.Group</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#AddPlayer">
+AddPlayer
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#ComputeMembers">
+ComputeMembers
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#GetDefaultRank">
+GetDefaultRank
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#GroupAdd">
+GroupAdd
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#GroupLoad">
+GroupLoad
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#GroupRemove">
+GroupRemove
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#IsNameUnique">
+IsNameUnique
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#Load">
+Load
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#NetworkRanks">
+NetworkRanks
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#PlayerRankShift">
+PlayerRankShift
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#RankShift">
+RankShift
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#Remove">
+Remove
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#RemoveByName">
+RemoveByName
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#RemovePlayer">
+RemovePlayer
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#RemovePlayerMass">
+RemovePlayerMass
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#UpdateMaxMembers">
+UpdateMaxMembers
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.group/#UpdatePlayerRank">
+UpdatePlayerRank
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.hooks/">impulse.Hooks</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.hooks/#Register">
+Register
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.hooks/#UnRegister">
+UnRegister
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.hunger/">impulse.Hunger</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.hunger/#FeedHunger">
+FeedHunger
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.hunger/#GetHunger">
+GetHunger
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.hunger/#SetHunger">
+SetHunger
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.inventory/">impulse.Inventory</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.inventory/#ClassToNetID">
+ClassToNetID
+                                            </a>
+                                        </li>
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.inventory/#GetCraftingTime">
+GetCraftingTime
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.inventory/#PickRandomCraftSound">
+PickRandomCraftSound
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.inventory/#RegisterBench">
+RegisterBench
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.inventory/#RegisterItem">
+RegisterItem
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.inventory/#RegisterMixture">
+RegisterMixture
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.logs/">impulse.Logs</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.logs/#Database">
+Database
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.logs/#Debug">
+Debug
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.logs/#Error">
+Error
+                                            </a>
+                                        </li>
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.logs/#Info">
+Info
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.logs/#Success">
+Success
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.logs/#Warning">
+Warning
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.menumessage/">impulse.MenuMessage</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.menumessage/#Add">
+Add
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.menumessage/#CanSee">
+CanSee
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.menumessage/#Remove">
+Remove
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.menumessage/#Save">
+Save
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.relationships/">impulse.Relationships</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.relationships/#ApplyTeamRelationships">
+ApplyTeamRelationships
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.relationships/#GetTeamDisposition">
+GetTeamDisposition
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../libraries/impulse.relationships/#InitNPCRelationships">
+InitNPCRelationships
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.save/">impulse.Save</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.schema/">impulse.Schema</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.schema/#Load">
+Load
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.schema/#PiggyBoot">
+PiggyBoot
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.schema/#PiggyBootPlugin">
+PiggyBootPlugin
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.settings/">impulse.Settings</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.settings/#Get">
+Get
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.settings/#Load">
+Load
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.settings/#Set">
+Set
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../libraries/impulse.util/">impulse.Util</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#AddChatText">
+AddChatText
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.util/#DrawBlur">
+DrawBlur
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.util/#DrawBlurAt">
+DrawBlurAt
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.util/#DynamicScaleFontSize">
+DynamicScaleFontSize
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#FindHeadPos">
+FindHeadPos
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#FindInCrosshair">
+FindInCrosshair
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#FindPlayer">
+FindPlayer
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#GetAddress">
+GetAddress
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#GetRandomAmbientVO">
+GetRandomAmbientVO
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.util/#GetTextHeight">
+GetTextHeight
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.util/#GetTextSize">
+GetTextSize
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.util/#GetTextWidth">
+GetTextWidth
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#Include">
+Include
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#IncludeDir">
+IncludeDir
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.util/#MakeWorkbar">
+MakeWorkbar
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#MetersToUnit">
+MetersToUnit
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.util/#PushBlur">
+PushBlur
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#RemoveSpecialCharacters">
+RemoveSpecialCharacters
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#StringMatches">
+StringMatches
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#StringMatchesTable">
+StringMatchesTable
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#UnitToMeters">
+UnitToMeters
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../libraries/impulse.util/#WrapText">
+WrapText
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../libraries/impulse.util/#ZeroNumber">
+ZeroNumber
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+                    </ul>
+                </details>
+
+
+
+                <details class="category" open>
+                    <summary>
+                        <h2>Classes</h2>
+                    </summary>
+
+                    <ul>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../classes/entity/">Entity</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/entity/#BlastDoor">
+BlastDoor
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/entity/#CanBeCarried">
+CanBeCarried
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/entity/#EmitBudgetSound">
+EmitBudgetSound
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/entity/#EmitQueuedSounds">
+EmitQueuedSounds
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/entity/#GetBlocker">
+GetBlocker
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/entity/#GetDoorPartner">
+GetDoorPartner
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/entity/#IsButton">
+IsButton
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/entity/#IsChair">
+IsChair
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/entity/#IsDoor">
+IsDoor
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/entity/#IsDoorLocked">
+IsDoorLocked
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/entity/#IsPropDoor">
+IsPropDoor
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+
+                            <li>
+
+                                    <details >
+                                    <summary><a href="../../classes/player/">Player</a></summary>
+
+                                    <ul>
+
+
+
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#AchievementCheck">
+AchievementCheck
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#AchievementGive">
+AchievementGive
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#AchievementHas">
+AchievementHas
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#AchievementTake">
+AchievementTake
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#AddChatText">
+AddChatText
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#AddXP">
+AddXP
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#AllowScenePVSControl">
+AllowScenePVSControl
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#BreakLegs">
+BreakLegs
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#CalculateAchievementPoints">
+CalculateAchievementPoints
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#CanArrest">
+CanArrest
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#FeedHunger">
+FeedHunger
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#FixLegs">
+FixLegs
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#GetBrokenLegsStartTime">
+GetBrokenLegsStartTime
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#GetHunger">
+GetHunger
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#GetMaxInventoryStorage">
+GetMaxInventoryStorage
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#GetXP">
+GetXP
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#GiveTimedXP">
+GiveTimedXP
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#HasBrokenLegs">
+HasBrokenLegs
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm client"></span>
+                                            <a href="../../classes/player/#HasInventoryItem">
+HasInventoryItem
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#InSpawn">
+InSpawn
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#IsAdmin">
+IsAdmin
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#IsArrested">
+IsArrested
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#IsCharacterFemale">
+IsCharacterFemale
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#IsDeveloper">
+IsDeveloper
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#IsDonator">
+IsDonator
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#IsLeadAdmin">
+IsLeadAdmin
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#IsRunning">
+IsRunning
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#IsStuck">
+IsStuck
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#IsSuperAdmin">
+IsSuperAdmin
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#Notify">
+Notify
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#SetHandsBehindBack">
+SetHandsBehindBack
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#SetHunger">
+SetHunger
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#SetXP">
+SetXP
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm shared"></span>
+                                            <a href="../../classes/player/#SurfacePlaySound">
+SurfacePlaySound
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#TakeHunger">
+TakeHunger
+                                            </a>
+                                        </li>
+
+
+
+                                        <li>
+                                            <span class="realm server"></span>
+                                            <a href="../../classes/player/#TakeXP">
+TakeXP
+                                            </a>
+                                        </li>
+
+
+
+
+
+
+                                    </ul>
+                                    </details>
+
+                            </li>
+
+                    </ul>
+                </details>
+
+
+
+                <details class="category" open>
+                    <summary>
+                        <h2>Manual</h2>
+                    </summary>
+
+                    <ul>
+
+
+                            <li>
+
+                                    <a href="../../manual/00-installing/">Installing impulse on a server</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            </li>
+
+
+                            <li>
+
+                                    <a href="../../manual/10-devsetup/">Installing impulse locally (for development)</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            </li>
+
+
+                            <li>
+
+                                    <a href="../../manual/20-makingschema/">Making a schema</a>
+
+
+
+
+
+
+
+
+
+                            </li>
+
+
+                            <li>
+
+                                    <a href="../../manual/30-item/">Making an item</a>
+
+
+
+
+
+
+
+
+
+                            </li>
+
+
+                            <li>
+
+                                    <a href="../../manual/40-plugin/">Making a plugin</a>
+
+
+
+
+
+
+
+
+
+                            </li>
+
+
+                            <li>
+
+                                    <a href="../../manual/50-whitelists/">Team Whitelist Management Commands</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            </li>
+
+                    </ul>
+                </details>
+
+
+    </section>
+</nav>
+
+
+            <article>
+                    <div class="wrapper">
+
+<h1>Team Whitelist Management Commands</h1>
+
+<p>This system provides comprehensive commands for managing team whitelists in impulse-reforged.</p>
+
+<p><a name="Chat_Commands__In_Game_"></a></p>
+<h2>Chat Commands (In-Game)</h2>
+
+<p>All chat commands require admin permissions. Use these in chat by typing the command.</p>
+
+<h3><code>/addwhitelist &lt;player&gt; &lt;team&gt; &lt;level&gt;</code></h3>
+<p><strong>Aliases:</strong> <code>/whitelist</code></p>
+
+<p>Adds or updates a whitelist for a player on a specific team.</p>
+
+<p><strong>Arguments:</strong>
+- <code>&lt;player&gt;</code> - Player name or partial name
+- <code>&lt;team&gt;</code> - Team name (partial match) or team ID number
+- <code>&lt;level&gt;</code> - Whitelist level (1, 2, 3, etc.)</p>
+
+<p><strong>Examples:</strong></p>
+<pre><code> /addwhitelist John "Security Division" 2
+ /addwhitelist John 5 2
+ /whitelist John security 1
+</code></pre>
+
+
+<hr/>
+
+<h3><code>/removewhitelist &lt;player&gt; &lt;team&gt;</code></h3>
+<p><strong>Aliases:</strong> <code>/delwhitelist</code>, <code>/unwhitelist</code></p>
+
+<p>Removes a player's whitelist for a specific team.</p>
+
+<p><strong>Arguments:</strong>
+- <code>&lt;player&gt;</code> - Player name or partial name
+- <code>&lt;team&gt;</code> - Team name (partial match) or team ID number</p>
+
+<p><strong>Examples:</strong></p>
+<pre><code> /removewhitelist John "Security Division"
+ /unwhitelist John 5
+ /delwhitelist John security
+</code></pre>
+
+
+<hr/>
+
+<h3><code>/checkwhitelist &lt;player&gt; [team]</code></h3>
+<p><strong>Aliases:</strong> <code>/whitelistcheck</code>, <code>/wlcheck</code></p>
+
+<p>Checks a player's whitelist status. If no team is specified, shows all whitelists for that player.</p>
+
+<p><strong>Arguments:</strong>
+- <code>&lt;player&gt;</code> - Player name or partial name
+- <code>[team]</code> - (Optional) Team name or ID to check specific team</p>
+
+<p><strong>Examples:</strong></p>
+<pre><code> /checkwhitelist John
+ /checkwhitelist John "Security Division"
+ /wlcheck John security
+</code></pre>
+
+
+<hr/>
+
+<h3><code>/listwhitelists &lt;team&gt;</code></h3>
+<p><strong>Aliases:</strong> <code>/whitelistlist</code>, <code>/wllist</code></p>
+
+<p>Lists all players who have whitelists for a specific team, including offline players.</p>
+
+<p><strong>Arguments:</strong>
+- <code>&lt;team&gt;</code> - Team name (partial match) or team ID number</p>
+
+<p><strong>Examples:</strong></p>
+<pre><code> /listwhitelists "Security Division"
+ /listwhitelists 5
+ /wllist security
+</code></pre>
+
+
+<hr/>
+
+<h3><code>/teaminfo &lt;team&gt;</code></h3>
+<p><strong>Aliases:</strong> <code>/teamsinfo</code></p>
+
+<p>Shows detailed information about a team including:
+- Team ID and name
+- XP requirements
+- All ranks with their requirements and whitelist levels
+- All classes with their requirements and whitelist levels</p>
+
+<p><strong>Arguments:</strong>
+- <code>&lt;team&gt;</code> - Team name (partial match) or team ID number</p>
+
+<p><strong>Examples:</strong></p>
+<pre><code> /teaminfo "Security Division"
+ /teaminfo 5
+ /teamsinfo security
+</code></pre>
+
+
+<hr/>
+
+<p><a name="Console_Commands__Server___Client_Console_"></a></p>
+<h2>Console Commands (Server &amp; Client Console)</h2>
+
+<p>These commands can be used in the server console or client console (requires admin).</p>
+
+<h3><code>impulse_whitelists_add &lt;steamid64&gt; &lt;team&gt; &lt;level&gt;</code></h3>
+
+<p>Adds or updates a whitelist using SteamID64. Useful for offline players.</p>
+
+<p><strong>Arguments:</strong>
+- <code>&lt;steamid64&gt;</code> - 17-digit SteamID64
+- <code>&lt;team&gt;</code> - Team name (partial match) or team ID number
+- <code>&lt;level&gt;</code> - Whitelist level (1, 2, 3, etc.)</p>
+
+<p><strong>Examples:</strong></p>
+<pre><code> impulse_whitelists_add 76561198012345678 "Security Division" 2
+ impulse_whitelists_add 76561198012345678 5 2
+ impulse_whitelists_add 76561198012345678 security 1
+</code></pre>
+
+
+<hr/>
+
+<h3><code>impulse_whitelists_remove &lt;steamid64&gt; &lt;team&gt;</code></h3>
+
+<p>Removes a whitelist using SteamID64.</p>
+
+<p><strong>Arguments:</strong>
+- <code>&lt;steamid64&gt;</code> - 17-digit SteamID64
+- <code>&lt;team&gt;</code> - Team name (partial match) or team ID number</p>
+
+<p><strong>Examples:</strong></p>
+<pre><code> impulse_whitelists_remove 76561198012345678 "Security Division"
+ impulse_whitelists_remove 76561198012345678 5
+ impulse_whitelists_remove 76561198012345678 security
+</code></pre>
+
+
+<hr/>
+
+<h3><code>impulse_whitelists_list &lt;team&gt;</code></h3>
+
+<p>Lists all whitelisted players for a team.</p>
+
+<p><strong>Arguments:</strong>
+- <code>&lt;team&gt;</code> - Team name (partial match) or team ID number</p>
+
+<p><strong>Examples:</strong></p>
+<pre><code> impulse_whitelists_list "Security Division"
+ impulse_whitelists_list 5
+ impulse_whitelists_list security
+</code></pre>
+
+
+<hr/>
+
+<h3><code>impulse_listteams</code></h3>
+
+<p>Lists all available teams with their IDs and XP requirements. Useful for finding team IDs.</p>
+
+<p><strong>Example:</strong></p>
+<pre><code> impulse_listteams
+</code></pre>
+
+
+<hr/>
+
+<p><a name="Finding_Team_Names_and_IDs"></a></p>
+<h2>Finding Team Names and IDs</h2>
+
+<h3>Method 1: Use <code>/teaminfo</code> or <code>impulse_listteams</code></h3>
+<p>The easiest way to find team information:</p>
+<pre><code> impulse_listteams
+</code></pre>
+
+
+<h3>Method 2: Check Classes &amp; Ranks Tab</h3>
+<p>Open the F4 menu and go to Information > Classes &amp; Ranks to browse all teams.</p>
+
+<h3>Method 3: Partial Matching</h3>
+<p>You don't need the full team name - partial matches work:
+- "Security Division" can be: <code>security</code>, <code>sec</code>, <code>division</code>
+- "Medical Division" can be: <code>medical</code>, <code>medic</code>, <code>med</code>
+- "Research and Development" can be: <code>research</code>, <code>development</code>, <code>rd</code></p>
+
+<hr/>
+
+<p><a name="Understanding_Whitelist_Levels"></a></p>
+<h2>Understanding Whitelist Levels</h2>
+
+<p>Whitelist levels control access to specific ranks or classes within a team:</p>
+
+<ul>
+    <li><strong>Level 1</strong> - Access to ranks/classes marked with <code>whitelistLevel = 1</code></li>
+    <li><strong>Level 2</strong> - Access to Level 1 AND ranks/classes marked with <code>whitelistLevel = 2</code></li>
+    <li><strong>Level 3</strong> - Access to Level 1, 2, AND ranks/classes marked with <code>whitelistLevel = 3</code></li>
+</ul>
+
+<p>Higher levels include all lower levels.</p>
+
+<h3>Example: Security Division Ranks</h3>
+<pre><code> 1. Trainee (No whitelist needed)
+ 2. Junior Security Officer (No whitelist needed)
+ 3. Security Officer (No whitelist needed)
+ 4. Senior Security Officer (No whitelist needed)
+ 5. Security Sergeant (Whitelist Level 1)
+ 6. Security Lieutenant (Whitelist Level 2)
+ 7. Security Captain (Whitelist Level 3)
+</code></pre>
+
+
+<p>If you give a player Whitelist Level 2, they can play as:
+- All ranks with no whitelist requirement (1-4)
+- Sergeant (Level 1)
+- Lieutenant (Level 2)
+- But NOT Captain (requires Level 3)</p>
+
+<hr/>
+
+<p><a name="Tips"></a></p>
+<h2>Tips</h2>
+
+<ol>
+    <li><strong>Use Tab Completion</strong>: When typing player names in commands, you can use partial names</li>
+    <li><strong>Team IDs</strong>: Team IDs are faster to type than full names: <code>/addwhitelist John 5 2</code></li>
+    <li><strong>Check First</strong>: Use <code>/checkwhitelist</code> before removing to verify what level they have</li>
+    <li><strong>Bulk Operations</strong>: For multiple whitelists, use the console commands in a script</li>
+    <li><strong>Offline Players</strong>: Use console commands with SteamID64 for players who are offline</li>
+</ol>
+
+<hr/>
+
+<p><a name="Troubleshooting"></a></p>
+<h2>Troubleshooting</h2>
+
+<h3>"Invalid team" error</h3>
+<p>- Make sure you're using a valid team name or ID
+- Try using <code>impulse_listteams</code> to see available teams
+- Check spelling or try a partial match</p>
+
+<h3>"Could not find player" error</h3>
+<p>- Player must be online for chat commands
+- Use console commands with SteamID64 for offline players
+- Check spelling of player name</p>
+
+<h3>Player still can't access rank/class</h3>
+<p>1. Check they have the correct XP: Use <code>/teaminfo &lt;team&gt;</code> to see requirements
+2. Verify whitelist level: Use <code>/checkwhitelist &lt;player&gt; &lt;team&gt;</code>
+3. Make sure the rank/class requires the whitelist level you gave them
+4. Try removing and re-adding the whitelist</p>
+
+<hr/>
+
+<p><a name="Admin_Logging"></a></p>
+<h2>Admin Logging</h2>
+
+<p>All whitelist operations are logged to Lead Admins (super admins) in their chat, including:
+- Who performed the action
+- What action was performed
+- Target player and their SteamID64
+- Team and whitelist level</p>
+
+<p>This helps maintain accountability and audit trails.</p>
+
+                    </div>
+            </article>
+        </main>
+
+        <script type="text/javascript" src="../../app.js"></script>
+        <script type="text/javascript" src="../../highlight.min.js"></script>
+        <script type="text/javascript">
+            var elements = document.querySelectorAll("pre code")
+
+            hljs.configure({
+                languages: ["lua"]
+            });
+
+            for (var i = 0; i < elements.length; i++)
+            {
+                hljs.highlightBlock(elements[i]);
+            }
+        </script>
+    </body>
+</html>
